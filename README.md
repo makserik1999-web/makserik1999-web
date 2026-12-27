@@ -1,27 +1,27 @@
 # Marat
 
-I'm a backend developer in Aktau, Kazakhstan. I build AI agents that work inside a company's own tools and ask a person before they send anything.
+I'm a backend dev from Aktau, Kazakhstan. I make AI agents that work inside the tools a company already uses, and they ask a person before sending anything.
 
 ### Invoice Chaser
 
-An agent that drafts reminders for overdue invoices. Code checks that every number in the email is on the invoice, then the owner taps Send, Edit or Skip in Telegram. Each approval goes into a log that the database won't let anyone edit.
+This one chases unpaid invoices. The agent writes the reminders and reads the replies, so if somebody promises to pay on Friday it just leaves them alone till Friday. My code checks all the numbers in the email against the invoice, and then the owner presses Send, Edit or Skip. I keep the approvals in a log that the database won't let anyone edit.
 
-I wrote 18 bad drafts to test the checks. The first version caught 5, the current one catches 17. The one it misses is a legal threat with no wrong number in it, so a person still reads every email.
+I wrote 18 bad emails to see what gets through, and the first version only caught 5 of them. Now it catches 17. I'm still stuck on "we will take you to court", because there's no number in it to compare, and a person still has to read the emails before they go out.
 
-[Watch it in 72 seconds](https://youtu.be/RyDbf2iAzko). It runs on made-up invoices.
+[Watch the video (2:48)](https://youtu.be/kGjjITzVVqU). I made up the company in it. I've also run the agent on my own Gmail and a Google Sheet, but no business is using it yet.
 
 ### Morning Brief
 
-An agent with read-only access to Gmail, Google Calendar and Google Sheets. Every morning it sends the owner one Telegram message about what needs attention. If a source fails, the brief still arrives and says what is missing.
+Reads Gmail, Google Calendar and Google Sheets and sends the owner one Telegram message every morning with what needs attention. I tried turning some of them off and you still get the message, it just says what's missing.
 
 ### Akron
 
-[akronustaz.com](https://akronustaz.com) turns science and math questions into short animated explanations in Kazakh. I'm co-founder and CTO, and I work on the backend: FastAPI, WebSockets, MongoDB, Docker. [Code](https://github.com/makserik1999-web/qwerty-AI)
+[akronustaz.com](https://akronustaz.com) turns science and math questions into short animated explanations in Kazakh. I'm co-founder and CTO, and I work on the backend with FastAPI, WebSockets, MongoDB and Docker. [Code](https://github.com/makserik1999-web/qwerty-AI)
 
 ### Lead Finder
 
-A Telegram bot that reads public channels and picks out real requests for IT work from job ads, self-promotion and spam. It explains why each lead passed. [Code](https://github.com/makserik1999-web/parserbot)
+A Telegram bot that reads public channels and finds people who actually need IT work done, without the job ads, self-promo and spam. It also tells you why it picked each one. [Code](https://github.com/makserik1999-web/parserbot)
 
 ---
 
-I work with small automation agencies under their brand. If a client is asking you for an agent, [write to me here](https://marat-ai-agents.vercel.app/#contact).
+I work with small automation agencies under their brand. If your client wants an agent, [write to me here](https://marat-ai-agents.vercel.app/#contact).
