@@ -6,7 +6,7 @@ I'm a backend dev from Aktau, Kazakhstan. I make AI agents that work inside the 
 
 This one chases unpaid invoices. The agent writes the reminders and reads the replies, so if somebody promises to pay on Friday it just leaves them alone till Friday. My code checks all the numbers in the email against the invoice, and then the owner presses Send, Edit or Skip. I keep the approvals in a log that the database won't let anyone edit.
 
-I wrote 18 bad emails to see what gets through, and the first version only caught 5 of them. Now it catches 17. I'm still stuck on "we will take you to court", because there's no number in it to compare, and a person still has to read the emails before they go out.
+I wrote 18 bad emails to see what gets through, and the first version only caught 5 of them. Now it catches all 18. The last one was "we will take you to court", because there's no number in it to compare, so I added a second AI call that just reads the finished email and can only say no. A person still reads the emails before they go out.
 
 [Watch the video (2:48)](https://youtu.be/kGjjITzVVqU). I made up the company in it. I've also run the agent on my own Gmail and a Google Sheet, but no business is using it yet.
 
